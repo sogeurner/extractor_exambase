@@ -1,0 +1,100 @@
+{
+  "exam": {
+    "key": "microsoft/sc-100",
+    "vendor": "microsoft",
+    "slug": "sc-100",
+    "name": "sc 100",
+    "base": "https://www.exambase.com/exams/microsoft/sc-100/practice-questions/",
+    "total": 360,
+    "pages": 72,
+    "per_page": 5
+  },
+  "mode": "scrapling",
+  "questions": 5,
+  "coverage_complete": false,
+  "execution_complete": false,
+  "stopped_reason": "Scrapling no entregó acceso en la página 2: challenge_pending.",
+  "zip": "resultado.zip",
+  "review_pending": true,
+  "status": "blocked",
+  "failure": {
+    "kind": "challenge_pending",
+    "code": null,
+    "page": 2,
+    "url": "https://www.exambase.com/exams/microsoft/sc-100/practice-questions/2",
+    "message": "Scrapling no entregó acceso en la página 2: challenge_pending.",
+    "automatic_retry": false,
+    "provider": "cloudflare",
+    "retryable": false
+  },
+  "pages_saved": [
+    1
+  ],
+  "next_page": 1,
+  "resume_supported": true,
+  "runner_environment": "github-hosted",
+  "answers_present": 4,
+  "answers_missing": [
+    4
+  ],
+  "answers_complete": false,
+  "pages_pending_answers": [
+    1
+  ],
+  "pages_pending_images": [],
+  "answers_unmarked_in_source": [],
+  "references_complete": false,
+  "objects_preserved": 1,
+  "unresolved_references": [],
+  "metadata_unverified_questions": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "pages_pending_references": [
+    1
+  ],
+  "referenced_files_pending": [],
+  "pages_retried_for_metadata": [
+    1
+  ],
+  "restart_required": false,
+  "transport_failure": null,
+  "pages_recovered_offline": [],
+  "images_failed": [],
+  "images_requiring_review": [
+    "ea05445506f6f095c45a",
+    "32c42476a75e80760a6d"
+  ],
+  "missing_explanations": [],
+  "images_found": 2,
+  "images_downloaded": 2,
+  "empty_questions": [],
+  "empty_choices": [],
+  "run_id": "49361312153",
+  "exam_key": "microsoft/sc-100",
+  "updated_at": "2026-12-14T18:33:19.230719+00:00",
+  "zip_path": "bancos/microsoft/sc-100/resultado.zip",
+  "sha256": "3f87ef3555945088423b2a597a8949183f33294b22ba8f179eef02ddf7f4981a",
+  "bytes": 89366,
+  "last_attempt": {
+    "run_id": "49361312153",
+    "updated_at": "2026-12-14T18:33:19.230719+00:00",
+    "status": "blocked",
+    "failure": {
+      "kind": "challenge_pending",
+      "code": null,
+      "page": 2,
+      "url": "https://www.exambase.com/exams/microsoft/sc-100/practice-questions/2",
+      "message": "Scrapling no entregó acceso en la página 2: challenge_pending.",
+      "automatic_retry": false,
+      "provider": "cloudflare",
+      "retryable": false
+    },
+    "stopped_reason": "Scrapling no entregó acceso en la página 2: challenge_pending.",
+    "questions": 5,
+    "next_page": 1
+  }
+}
